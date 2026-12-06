@@ -1,0 +1,122 @@
+[
+  {
+    "file": "00_background_1.png",
+    "label": 0,
+    "name": "背景/无无人机",
+    "source": "0/58-a.npy"
+  },
+  {
+    "file": "00_background_2.png",
+    "label": 0,
+    "name": "背景/无无人机",
+    "source": "0/262-a.npy"
+  },
+  {
+    "file": "01_Phantom_3_1.png",
+    "label": 1,
+    "name": "DJI Phantom 3",
+    "source": "1/195-a.npy"
+  },
+  {
+    "file": "01_Phantom_3_2.png",
+    "label": 1,
+    "name": "DJI Phantom 3",
+    "source": "1/418-a.npy"
+  },
+  {
+    "file": "03_MATRICE_200_1.png",
+    "label": 3,
+    "name": "DJI MATRICE 200",
+    "source": "3/738-a.npy"
+  },
+  {
+    "file": "03_MATRICE_200_2.png",
+    "label": 3,
+    "name": "DJI MATRICE 200",
+    "source": "3/582-a.npy"
+  },
+  {
+    "file": "05_Air_2S_1.png",
+    "label": 5,
+    "name": "DJI Air 2S",
+    "source": "5/59-a.npy"
+  },
+  {
+    "file": "05_Air_2S_2.png",
+    "label": 5,
+    "name": "DJI Air 2S",
+    "source": "5/217-a.npy"
+  },
+  {
+    "file": "06_Mini_3_Pro_1.png",
+    "label": 6,
+    "name": "DJI Mini 3 Pro",
+    "source": "6/475-a.npy"
+  },
+  {
+    "file": "06_Mini_3_Pro_2.png",
+    "label": 6,
+    "name": "DJI Mini 3 Pro",
+    "source": "6/115-a.npy"
+  },
+  {
+    "file": "10_Mavic_3_1.png",
+    "label": 10,
+    "name": "DJI Mavic 3",
+    "source": "10/451-a.npy"
+  },
+  {
+    "file": "10_Mavic_3_2.png",
+    "label": 10,
+    "name": "DJI Mavic 3",
+    "source": "10/156-a.npy"
+  },
+  {
+    "file": "14_AVATA_1.png",
+    "label": 14,
+    "name": "DJI AVATA",
+    "source": "14/561-a.npy"
+  },
+  {
+    "file": "14_AVATA_2.png",
+    "label": 14,
+    "name": "DJI AVATA",
+    "source": "14/284-a.npy"
+  },
+  {
+    "file": "17_VBar_1.png",
+    "label": 17,
+    "name": "VBar",
+    "source": "17/411-a.npy"
+  },
+  {
+    "file": "17_VBar_2.png",
+    "label": 17,
+    "name": "VBar",
+    "source": "17/213-a.npy"
+  },
+  {
+    "file": "18_FrSky_X20_1.png",
+    "label": 18,
+    "name": "FrSky X20",
+    "source": "18/525-a.npy"
+  },
+  {
+    "file": "18_FrSky_X20_2.png",
+    "label": 18,
+    "name": "FrSky X20",
+    "source": "18/200-a.npy"
+  },
+  {
+    "file": "23_Skydroid_1.png",
+    "label": 23,
+    "name": "Skydroid",
+    "source": "23/459-a.npy"
+  },
+  {
+    "file": "23_Skydroid_2.png",
+    "label": 23,
+    "name": "Skydroid",
+    "source": "23/299-a.npy"
+  }
+]
